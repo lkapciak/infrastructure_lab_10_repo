@@ -4,4 +4,5 @@ data/**
 # Allow DVC metadata
 !data/**/
 !data/**/*.dvc
+!data/**/.gitkeep
 *.cache

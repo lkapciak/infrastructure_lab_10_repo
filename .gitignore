@@ -6,3 +6,4 @@ data/**
 !data/**/*.dvc
 !data/**/.gitkeep
 *.cache
+.env
